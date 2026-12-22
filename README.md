@@ -1,39 +1,31 @@
 # Hi, I'm Jainish Gupta 👋
 
-Software Developer based in Mumbai. I build backend-heavy products with Node.js, TypeScript and AWS, and I came into software from logistics and field inspections.
+Software Developer based in Mumbai. I build backend-heavy products with Node.js, TypeScript, and AWS, and came into software from logistics and field inspections.
 
 🌐 **Portfolio:** [jainish.space](https://jainish.space)
 
-## What I do
+---
 
-- 🚆 Software Developer at **Hirect LTD**, building DRMS for Indian Railways (braking and engine telemetry) with Node, AWS, Postgres, React and GitHub CI/CD.
-- 💸 Co-founder at **Trustopay**, a fintech platform handling 1000+ transactions a day and placed in the WTFund top 1%.
-- 📈 APIs serving 50,000+ daily requests at 99.9% uptime.
-- 🎮 Game Developer background: hypercasual games with 300,000+ downloads, and 3D industrial apps for Tata Steel and JSW.
-- 🏫 Built software used by 500+ institutions (Class And Class).
+### What I do
 
-## Tech stack
+- 🚆 **Software Developer at Hirect LTD** — building DRMS for Indian Railways (braking and engine telemetry) with Node.js, AWS, PostgreSQL, React, and GitHub CI/CD.
+- 💸 **Co-founded Trustopay** — a fintech platform handling 1,000+ daily transactions, placed in the WTFund top 1%.
+- 📈 **High-availability APIs** — designed and maintained backend services serving 50,000+ daily requests at 99.9% uptime.
+- 🎮 **Game & 3D Dev background** — shipped hypercasual games with 300,000+ downloads and 3D industrial apps for Tata Steel and JSW.
+- 🏫 **EdTech** — built software used by 500+ institutions (Class And Class).
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+### Tech stack
 
-REST APIs · Microservices · WebSockets · CI/CD
+`Node.js` · `TypeScript` · `React` · `Express` · `PostgreSQL` · `MongoDB` · `AWS` · `Docker` · `Unity` · `Flutter` · `React Native`
 
-## Open to
+**Focus areas:** REST APIs · Microservices · WebSockets · CI/CD
 
-Full-time roles at product companies and startups, freelance work, fintech consulting and CTO advisory.
+### Open to
 
-## Get in touch
+Full-time roles at product companies and startups, freelance work, fintech consulting, and CTO advisory.
+
+### Get in touch
 
 - 📫 [connect@jainish.space](mailto:connect@jainish.space)
-- 💼 [LinkedIn](https://linkedin.com/in/jainish-gupta/)
+- 💼 [LinkedIn](https://in.linkedin.com/in/jainish-gupta)
 - 🌐 [jainish.space](https://jainish.space)
