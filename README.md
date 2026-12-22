@@ -16,7 +16,7 @@ Software Developer based in Mumbai. I build backend-heavy products with Node.js,
 
 ### Tech stack
 
-`Node.js` · `TypeScript` · `React` · `Express` · `PostgreSQL` · `MongoDB` · `AWS` · `Docker` · `Unity` · `Flutter` · `React Native`
+`Node.js` · `TypeScript` · `React` · `Express` · `PostgreSQL` · `MongoDB` · `AWS` · `Docker` · `Unity` · `React Native`
 
 **Focus areas:** REST APIs · Microservices · WebSockets · CI/CD
 
