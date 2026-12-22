@@ -37,8 +37,3 @@ Full-time roles at product companies and startups, freelance work, fintech consu
 - 📫 [connect@jainish.space](mailto:connect@jainish.space)
 - 💼 [LinkedIn](https://linkedin.com/in/jainish-gupta/)
 - 🌐 [jainish.space](https://jainish.space)
-
-## GitHub stats
-
-![AurtherRod's GitHub stats](https://github-readme-stats.vercel.app/api?username=AurtherRod&show_icons=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AurtherRod&layout=compact)
